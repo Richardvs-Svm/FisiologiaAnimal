@@ -127,7 +127,8 @@
             Si has leído la información y deseas asistir, escribe tu nombre completo.
           </p>
 
-          <form id="consentForm" method="post" target="submissionFrame" novalidate>
+          <!--<form id="consentForm" method="post" target="submissionFrame" novalidate>-->
+          <form id="consentForm">
             <label class="name-field" for="studentName">
               Nombre completo
               <input
@@ -161,7 +162,7 @@
             <input type="hidden" name="aceptacion" value="Acepto participar" />
             <input id="sourcePage" type="hidden" name="paginaOrigen" value="" />
 
-            <button class="primary-button" id="submitButton" type="submit">
+            <!--<button class="primary-button" id="submitButton" type="submit">-->
               <span>Acepto participar</span>
               <span aria-hidden="true">→</span>
             </button>
