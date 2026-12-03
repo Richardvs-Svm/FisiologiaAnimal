@@ -1,0 +1,46 @@
+FISIOLOGÍA ANIMAL — VERSIÓN FINAL
+Facultad de Ciencias - UNAM
+
+ARCHIVOS PARA GITHUB / GITHUB PAGES
+  index.html
+  styles.css
+  course.js
+  assets/animal-hero.png
+
+Sube estos archivos conservando la carpeta assets junto a index.html.
+No requieren instalación, compilación ni dependencias de Node.
+Puedes abrir index.html directamente en tu navegador.
+
+Si actualizas el sitio actual, conserva sus carpetas tema1, tema3 y las demás
+actividades. Esta entrega prepara la página principal y no sustituye las
+páginas de las actividades. Sus seis enlaces conservan las URL actuales.
+
+CONTENIDO Y MANTENIMIENTO
+Edita index.html para añadir actividades, cambiar enlaces o editar temas.
+Busca GUÍA DE EDICIÓN para encontrar la plantilla que puedes copiar.
+Cada tema está delimitado por INICIO TEMA y FIN TEMA. Dentro de cada uno,
+busca AÑADIR NUEVA ACTIVIDAD DEL TEMA para encontrar el lugar donde pegarla.
+Cada actividad es un bloque <a class="activity-link">...</a>: modifica href
+para el enlace, <strong> para el título y <small> para la descripción breve.
+Para eliminar una actividad, borra ese bloque completo. No edites course.js.
+Conserva el contenedor activity-links y el mensaje pending de cada tema;
+el mensaje de próximas actividades se muestra solo cuando no quedan enlaces.
+Para añadir un tema, copia un artículo completo y cambia su número, nombre,
+icono y data-topic. Actualiza también el encabezado Los nueve temas si procede.
+
+Los temas y actividades están escritos en HTML y funcionan sin JavaScript.
+course.js solo activa búsqueda y filtros leyendo el contenido de index.html.
+Las cantidades de actividades no se publican.
+Incluye nueve temas, búsqueda sin distinción de acentos, filtro de temas con
+actividades y etiquetas de participación voluntaria para ambas sesiones con insectos.
+
+DISEÑO FINAL
+Cabeceras de tema azul marino, etiquetas TEMA en dorado, títulos e iconos blancos,
+actividades con viñetas y resaltado dorado al pasar el ratón o usar el teclado.
+No incluye enlaces a propuestas de diseño ni referencias a un grupo o año.
+
+Las imágenes son locales. Las fuentes web se cargan desde Google Fonts;
+se usan Georgia y Arial como alternativas si no hay conexión.
+La portada animal se generó con la herramienta integrada image_gen.
+El prompt y las propuestas originales se conservaron en la carpeta hermana
+Fisiología Animal - propuestas, junto con la fotografía del escarabajo.

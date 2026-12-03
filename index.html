@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Actividades de Fisiología Animal. Facultad de Ciencias - UNAM.">
+  <title>Fisiología Animal | Facultad de Ciencias - UNAM</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="course.js" defer></script>
+</head>
+<body data-design="atlas">
+  <a class="skip" href="#temas">Saltar a los temas</a>
+
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">φ</span>
+      <span>Fisiología Animal</span>
+    </a>
+    <nav aria-label="Navegación principal">
+      <a class="parent-link" href="https://poikilomorph.com/">poikilomorph.com</a>
+    </nav>
+    <span class="institution">Facultad de Ciencias - UNAM</span>
+  </header>
+
+  <main>
+    <section class="atlas-hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Espacio de aprendizaje</p>
+        <h1>Fisiología<br><em>Animal</em></h1>
+        <p>Explora los temas del curso y elige tu próxima actividad.</p>
+        <a class="gold-button" href="#temas">Explorar los temas</a>
+      </div>
+    </section>
+
+    <section class="catalog container" id="temas" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">El curso, a tu alcance</p>
+          <!-- Si añades o eliminas temas, actualiza también este título. -->
+          <h2 id="catalog-title">Los nueve temas</h2>
+          <p>Un recorrido por los principios y sistemas de la fisiología animal.</p>
+        </div>
+        <span class="section-note">Aprender · Conectar · Comprender</span>
+      </div>
+
+      <!-- JavaScript solo activa estos controles; el contenido no depende de él. -->
+      <div class="toolbar" data-controls hidden>
+        <div class="filters" role="group" aria-label="Filtrar temas">
+          <button type="button" data-filter="all" aria-pressed="true">Todos los temas</button>
+          <button type="button" data-filter="available" aria-pressed="false">Con actividades</button>
+        </div>
+        <label class="search">
+          <span class="sr-only">Buscar tema o actividad</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg>
+          <input type="search" placeholder="Buscar tema o actividad" autocomplete="off">
+        </label>
+      </div>
+      <p class="result-status sr-only" role="status" aria-live="polite"></p>
+      <p class="no-results" hidden>No encontramos coincidencias. Prueba con otro tema o actividad.</p>
+
+      <!--
+      GUÍA DE EDICIÓN — TODO EL CONTENIDO SE EDITA EN ESTE HTML
+
+      AÑADIR UNA ACTIVIDAD
+      Copia la plantilla de abajo dentro de <div class="activity-links"> del tema
+      correspondiente, en el lugar marcado AÑADIR NUEVA ACTIVIDAD. Cambia href,
+      el título en <strong> y el tipo o descripción breve en <small>.
+      Usa la URL de tu actividad. No necesitas modificar course.js.
+
+      PLANTILLA PARA COPIAR (solo el bloque <a>...</a>):
+          <a class="activity-link" href="https://animalphysiology.poikilomorph.com/RUTA-DE-LA-ACTIVIDAD/">
+            <span>
+              <strong>Título de la actividad</strong>
+              <small>Tipo o descripción breve de la actividad</small>
+            </span>
+          </a>
+
+      ELIMINAR UNA ACTIVIDAD
+      Borra su bloque completo desde <a class="activity-link" ...> hasta </a>.
+      Conserva el contenedor activity-links y el párrafo pending. El mensaje
+      Actividades próximamente aparece solo cuando no hay actividades.
+
+      AÑADIR O ELIMINAR UN TEMA
+      Copia o borra el bloque completo entre INICIO TEMA y FIN TEMA. Edita el
+      número, el nombre y data-topic para identificarlo. El SVG es el icono.
+      La búsqueda y los filtros reconocen automáticamente los temas y enlaces.
+      -->
+      <div class="topic-grid">
+      <!-- ========== INICIO TEMA 01 ========== -->
+      <article class="topic-card" data-topic="01">
+        <div class="card-heading">
+          <div>
+            <!-- EDITAR TEMA: cambia aquí el número y el nombre. -->
+            <p class="eyebrow">Tema 01</p>
+            <h3>Principios generales en fisiología</h3>
+          </div>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v17M5 21h14M3 8h18M5 8l-3 7h6L5 8Zm14 0-3 7h6l-3-7Z"/><circle cx="12" cy="4" r="2"/></svg>
+        </div>
+
+        <!-- ACTIVIDADES DEL TEMA 01: añade o elimina bloques <a class="activity-link">. -->
+        <div class="activity-links">
+          <!-- INICIO ACTIVIDAD: edita el enlace, el título y la descripción. -->
+          <a class="activity-link" href="https://animalphysiology.poikilomorph.com/tema1/crucigrama/">
+            <span>
+              <strong>Crucigrama</strong>
+              <small>Práctica interactiva</small>
+            </span>
+          </a>
+          <!-- FIN ACTIVIDAD -->
+
+          <!-- INICIO ACTIVIDAD: edita el enlace, el título y la descripción. -->
+          <a class="activity-link" href="https://animalphysiology.poikilomorph.com/tema1/milliongame/">
+            <span>
+              <strong>El Gran Reto Fisiológico</strong>
+              <small>Juego de comprensión</small>
+            </span>
+          </a>
+          <!-- FIN ACTIVIDAD -->
+
+          <!-- AÑADIR NUEVA ACTIVIDAD DEL TEMA 01 AQUÍ (usa la plantilla de arriba). -->
+        </div>
+        <!-- Este mensaje se muestra automáticamente solo si el tema no contiene actividades. -->
+        <p class="pending">Actividades próximamente</p>
+      </article>
+      <!-- ========== FIN TEMA 01 ========== -->
+
+      <!-- ========== INICIO TEMA 02 ========== -->
+      <article class="topic-card" data-topic="02">
+        <div class="card-heading">
+          <div>
+            <!-- EDITAR TEMA: cambia aquí el número y el nombre. -->
+            <p class="eyebrow">Tema 02</p>
+            <h3>Propiedades intrínsecas de las células excitables</h3>
+          </div>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 17h6l3-13 3 18 3-9 2 4h5"/></svg>
+        </div>
+
+        <!-- ACTIVIDADES DEL TEMA 02: añade o elimina bloques <a class="activity-link">. -->
+        <div class="activity-links">
+          <!-- AÑADIR NUEVA ACTIVIDAD DEL TEMA 02 AQUÍ (usa la plantilla de arriba). -->
+        </div>
+        <!-- Este mensaje se muestra automáticamente solo si el tema no contiene actividades. -->
+        <p class="pending">Actividades próximamente</p>
+      </article>
+      <!-- ========== FIN TEMA 02 ========== -->
+
+      <!-- ========== INICIO TEMA 03 ========== -->
+      <article class="topic-card" data-topic="03">
+        <div class="card-heading">
+          <div>
+            <!-- EDITAR TEMA: cambia aquí el número y el nombre. -->
+            <p class="eyebrow">Tema 03</p>
+            <h3>Sinapsis y organización del sistema nervioso</h3>
+          </div>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9V5m0 0L8 2m4 3 4-3M9 11 5 9 2 5m3 4-4 2m14 0 4-2 3-4m-3 4 4 2M10 15l-4 5-4 1m4-1 1 3m7-8 4 5 4 1m-4-1-1 3M12 16v7"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg>
+        </div>
+
+        <!-- ACTIVIDADES DEL TEMA 03: añade o elimina bloques <a class="activity-link">. -->
+        <div class="activity-links">
+          <!-- INICIO ACTIVIDAD: edita el enlace, el título y la descripción. -->
+          <a class="activity-link" href="https://animalphysiology.poikilomorph.com/tema3/sinapsis/">
+            <span>
+              <strong>Sinapsis en secuencia</strong>
+              <small>Rompecabezas y secuencia</small>
+            </span>
+          </a>
+          <!-- FIN ACTIVIDAD -->
+
+          <!-- INICIO ACTIVIDAD: edita el enlace, el título y la descripción. -->
+          <a class="activity-link" href="https://animalphysiology.poikilomorph.com/tema3/consentimiento-practica-insectos/">
+            <span>
+              <strong>Observación de insectos</strong>
+              <small>Participación voluntaria</small>
+            </span>
+          </a>
+          <!-- FIN ACTIVIDAD -->
+
+          <!-- INICIO ACTIVIDAD: edita el enlace, el título y la descripción. -->
+          <a class="activity-link" href="https://animalphysiology.poikilomorph.com/tema3/consentimiento-practica-insectos2/">
+            <span>
+              <strong>Electrofisiología en insectos</strong>
+              <small>Participación voluntaria</small>
+            </span>
+          </a>
+          <!-- FIN ACTIVIDAD -->
+
+          <!-- AÑADIR NUEVA ACTIVIDAD DEL TEMA 03 AQUÍ (usa la plantilla de arriba). -->
+        </div>
+        <!-- Este mensaje se muestra automáticamente solo si el tema no contiene actividades. -->
+        <p class="pending">Actividades próximamente</p>
+      </article>
+      <!-- ========== FIN TEMA 03 ========== -->
+
+      <!-- ========== INICIO TEMA 04 ========== -->
+      <article class="topic-card" data-topic="04">
+        <div class="card-heading">
+          <div>
+            <!-- EDITAR TEMA: cambia aquí el número y el nombre. -->
+            <p class="eyebrow">Tema 04</p>
+            <h3>Procesos sensoriales</h3>
+          </div>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12Z"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg>
+        </div>
+
+        <!-- ACTIVIDADES DEL TEMA 04: añade o elimina bloques <a class="activity-link">. -->
+        <div class="activity-links">
+          <!-- AÑADIR NUEVA ACTIVIDAD DEL TEMA 04 AQUÍ (usa la plantilla de arriba). -->
+        </div>
+        <!-- Este mensaje se muestra automáticamente solo si el tema no contiene actividades. -->
+        <p class="pending">Actividades próximamente</p>
+      </article>
+      <!-- ========== FIN TEMA 04 ========== -->
+
+      <!-- ========== INICIO TEMA 05 ========== -->
+      <article class="topic-card" data-topic="05">
+        <div class="card-heading">
+          <div>
+            <!-- EDITAR TEMA: cambia aquí el número y el nombre. -->
+            <p class="eyebrow">Tema 05</p>
+            <h3>Regulación endocrina</h3>
+          </div>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 7 7-4 7 4v8l-7 4-7-4V7Zm14 0 4-3M18 15l4 4M4 15l-3 3"/><circle cx="22" cy="3" r="1.5"/><circle cx="22" cy="20" r="1.5"/></svg>
+        </div>
+
+        <!-- ACTIVIDADES DEL TEMA 05: añade o elimina bloques <a class="activity-link">. -->
+        <div class="activity-links">
+          <!-- AÑADIR NUEVA ACTIVIDAD DEL TEMA 05 AQUÍ (usa la plantilla de arriba). -->
+        </div>
+        <!-- Este mensaje se muestra automáticamente solo si el tema no contiene actividades. -->
+        <p class="pending">Actividades próximamente</p>
+      </article>
+      <!-- ========== FIN TEMA 05 ========== -->
+
+      <!-- ========== INICIO TEMA 06 ========== -->
+      <article class="topic-card" data-topic="06">
+        <div class="card-heading">
+          <div>
+            <!-- EDITAR TEMA: cambia aquí el número y el nombre. -->
+            <p class="eyebrow">Tema 06</p>
+            <h3>Músculos y movimiento</h3>
+          </div>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 22c4-2 2-6 5-12C10 4 17 4 22 2c-2 5-2 12-8 15-6 3-10 1-12 5ZM3 21 21 3M6 18c1-4 7-10 12-12M8 18c5-2 9-6 10-10"/></svg>
+        </div>
+
+        <!-- ACTIVIDADES DEL TEMA 06: añade o elimina bloques <a class="activity-link">. -->
+        <div class="activity-links">
+          <!-- AÑADIR NUEVA ACTIVIDAD DEL TEMA 06 AQUÍ (usa la plantilla de arriba). -->
+        </div>
+        <!-- Este mensaje se muestra automáticamente solo si el tema no contiene actividades. -->
+        <p class="pending">Actividades próximamente</p>
+      </article>
+      <!-- ========== FIN TEMA 06 ========== -->
+
+      <!-- ========== INICIO TEMA 07 ========== -->
+      <article class="topic-card" data-topic="07">
+        <div class="card-heading">
+          <div>
+            <!-- EDITAR TEMA: cambia aquí el número y el nombre. -->
+            <p class="eyebrow">Tema 07</p>
+            <h3>Intercambio de gases y sistemas circulatorios</h3>
+          </div>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21S2 15 2 8c0-5 7-6 10-1 3-5 10-4 10 1 0 7-10 13-10 13Z"/><path d="M3 12h4l2-4 4 8 2-4h6"/></svg>
+        </div>
+
+        <!-- ACTIVIDADES DEL TEMA 07: añade o elimina bloques <a class="activity-link">. -->
+        <div class="activity-links">
+          <!-- AÑADIR NUEVA ACTIVIDAD DEL TEMA 07 AQUÍ (usa la plantilla de arriba). -->
+        </div>
+        <!-- Este mensaje se muestra automáticamente solo si el tema no contiene actividades. -->
+        <p class="pending">Actividades próximamente</p>
+      </article>
+      <!-- ========== FIN TEMA 07 ========== -->
+
+      <!-- ========== INICIO TEMA 08 ========== -->
+      <article class="topic-card" data-topic="08">
+        <div class="card-heading">
+          <div>
+            <!-- EDITAR TEMA: cambia aquí el número y el nombre. -->
+            <p class="eyebrow">Tema 08</p>
+            <h3>Metabolismo energético y fisiología térmica</h3>
+          </div>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 0v3m0 18v3M0 12h3m18 0h3M3 3l2 2m14 14 2 2M3 21l2-2M19 5l2-2"/></svg>
+        </div>
+
+        <!-- ACTIVIDADES DEL TEMA 08: añade o elimina bloques <a class="activity-link">. -->
+        <div class="activity-links">
+          <!-- INICIO ACTIVIDAD: edita el enlace, el título y la descripción. -->
+          <a class="activity-link" href="https://animalphysiology.poikilomorph.com/tema1/termorregulacion/">
+            <span>
+              <strong>Guía de estrategias térmicas</strong>
+              <small>Lectura y clasificador interactivo</small>
+            </span>
+          </a>
+          <!-- FIN ACTIVIDAD -->
+
+          <!-- AÑADIR NUEVA ACTIVIDAD DEL TEMA 08 AQUÍ (usa la plantilla de arriba). -->
+        </div>
+        <!-- Este mensaje se muestra automáticamente solo si el tema no contiene actividades. -->
+        <p class="pending">Actividades próximamente</p>
+      </article>
+      <!-- ========== FIN TEMA 08 ========== -->
+
+      <!-- ========== INICIO TEMA 09 ========== -->
+      <article class="topic-card" data-topic="09">
+        <div class="card-heading">
+          <div>
+            <!-- EDITAR TEMA: cambia aquí el número y el nombre. -->
+            <p class="eyebrow">Tema 09</p>
+            <h3>Osmorregulación y excreción de productos nitrogenados</h3>
+          </div>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2S4 11 4 16a8 8 0 0 0 16 0c0-5-8-14-8-14Z"/><path d="M8 15c-1 3 1 5 4 5"/></svg>
+        </div>
+
+        <!-- ACTIVIDADES DEL TEMA 09: añade o elimina bloques <a class="activity-link">. -->
+        <div class="activity-links">
+          <!-- AÑADIR NUEVA ACTIVIDAD DEL TEMA 09 AQUÍ (usa la plantilla de arriba). -->
+        </div>
+        <!-- Este mensaje se muestra automáticamente solo si el tema no contiene actividades. -->
+        <p class="pending">Actividades próximamente</p>
+      </article>
+      <!-- ========== FIN TEMA 09 ========== -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Fisiología Animal</span>
+    <span>Facultad de Ciencias - UNAM</span>
+  </footer>
+</body>
+</html>
