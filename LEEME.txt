@@ -1,46 +1,55 @@
-FISIOLOGÍA ANIMAL — VERSIÓN FINAL
-Facultad de Ciencias - UNAM
+GALERÍA DE CARTELES — FISIOLOGÍA ANIMAL
 
-ARCHIVOS PARA GITHUB / GITHUB PAGES
-  index.html
-  styles.css
-  course.js
-  assets/animal-hero.png
+La página está lista para subir a un alojamiento estático. No requiere instalación,
+compilación, servicios externos ni conexión con Codex. Puedes abrir index.html
+directamente para revisarla.
 
-Sube estos archivos conservando la carpeta assets junto a index.html.
-No requieren instalación, compilación ni dependencias de Node.
-Puedes abrir index.html directamente en tu navegador.
+PARA SUBIR
+1. Añade index.html, posters.js, assets/ e imagenes/ a la carpeta galeria/ del
+   repositorio que publica tu sitio en GitHub. Conserva las subcarpetas.
+2. El archivo index.html debe quedar directamente dentro de galeria/.
+3. La dirección resultante será https://animalphysiology.poikilomorph.com/galeria/
+   si eliges ese nombre en el servidor. Esta página todavía no se ha publicado.
+4. Para enlazarla desde las otras páginas del sitio, añade a sus menús:
+   <a href="/galeria/">Galería</a>
+   El menú de esta página ya incluye Galería, Todas las actividades y poikilomorph.com.
 
-Si actualizas el sitio actual, conserva sus carpetas tema1, tema3 y las demás
-actividades. Esta entrega prepara la página principal y no sustituye las
-páginas de las actividades. Sus seis enlaces conservan las URL actuales.
+SUSTITUIR LOS CINCO EJEMPLOS
+- Los cinco PNG incluidos son verticales (900 × 1240) y son marcadores de posición.
+- Copia tus JPG o PNG a imagenes/. Usa nombres sencillos sin espacios ni acentos.
+- Edita posters.js. Cada entrada contiene título, autores, semestre y ruta de imagen.
+- Cambia title, authors, semester y src por los datos del cartel real.
+- Elimina example: true de las entradas que ya no sean ejemplos.
+- No es necesario modificar gallery.js, gallery.css ni el contador.
 
-CONTENIDO Y MANTENIMIENTO
-Edita index.html para añadir actividades, cambiar enlaces o editar temas.
-Busca GUÍA DE EDICIÓN para encontrar la plantilla que puedes copiar.
-Cada tema está delimitado por INICIO TEMA y FIN TEMA. Dentro de cada uno,
-busca AÑADIR NUEVA ACTIVIDAD DEL TEMA para encontrar el lugar donde pegarla.
-Cada actividad es un bloque <a class="activity-link">...</a>: modifica href
-para el enlace, <strong> para el título y <small> para la descripción breve.
-Para eliminar una actividad, borra ese bloque completo. No edites course.js.
-Conserva el contenedor activity-links y el mensaje pending de cada tema;
-el mensaje de próximas actividades se muestra solo cuando no quedan enlaces.
-Para añadir un tema, copia un artículo completo y cambia su número, nombre,
-icono y data-topic. Actualiza también el encabezado Los nueve temas si procede.
+Ejemplo de una entrada real (sustituye los textos y el nombre de archivo):
+  { id: '2027-1-cartel-01', title: 'Título del cartel', authors: 'Nombre 1, Nombre 2',
+    semester: '2027-1', src: 'imagenes/2027-1-cartel-01.jpg' },
 
-Los temas y actividades están escritos en HTML y funcionan sin JavaScript.
-course.js solo activa búsqueda y filtros leyendo el contenido de index.html.
-Las cantidades de actividades no se publican.
-Incluye nueve temas, búsqueda sin distinción de acentos, filtro de temas con
-actividades y etiquetas de participación voluntaria para ambas sesiones con insectos.
+PARA AGREGAR NUEVAS GENERACIONES
+Añade imágenes a imagenes/ y entradas a posters.js. El número se calcula a partir
+de esa lista cada vez que se abre o recarga la página. Copiar una imagen a la carpeta
+por sí solo no la incorpora a la galería. El orden de la lista determina el orden de
+las miniaturas; puedes poner las generaciones nuevas al principio. El semestre se
+muestra únicamente en la cabecera de la imagen ampliada. No hay un límite fijo de
+cinco carteles. Las entradas sin una ruta src válida se omiten del contador.
 
-DISEÑO FINAL
-Cabeceras de tema azul marino, etiquetas TEMA en dorado, títulos e iconos blancos,
-actividades con viñetas y resaltado dorado al pasar el ratón o usar el teclado.
-No incluye enlaces a propuestas de diseño ni referencias a un grupo o año.
+MINIATURAS OPCIONALES
+Para archivos originales muy pesados, crea una versión más ligera y añade
+thumbnail: 'imagenes/miniatura-cartel-01.jpg' a su entrada. src siempre apunta al
+original. La página respeta la proporción y no recorta los carteles.
 
-Las imágenes son locales. Las fuentes web se cargan desde Google Fonts;
-se usan Georgia y Arial como alternativas si no hay conexión.
-La portada animal se generó con la herramienta integrada image_gen.
-El prompt y las propuestas originales se conservaron en la carpeta hermana
-Fisiología Animal - propuestas, junto con la fotografía del escarabajo.
+VISTA AMPLIADA
+Se cierra con Cerrar, con Esc o haciendo clic fuera del panel. Los botones + y −
+ajustan el zoom en pasos de 25 puntos porcentuales, entre 50 % y 400 %.
+100 % corresponde a la imagen ajustada al visor. Ajustar regresa a esa vista.
+Puedes desplazarte por la imagen ampliada con las barras de desplazamiento o con el dedo.
+Abrir imagen original abre el JPG o PNG en otra pestaña.
+
+ARCHIVO
+disenos-previos/ conserva las propuestas de esta conversación. herramientas/
+contiene el generador opcional de PNG de ejemplo. La página no ejecuta ese script.
+No necesitas subir esas dos carpetas ni LEEME.txt para que funcione el sitio.
+Las miniaturas miden 7rem (112 px con la configuración de letra predeterminada).
+Las propuestas originales son fragmentos de vista previa de Codex; la versión
+galeria-refinada-exportada.html es una referencia independiente para el navegador.
