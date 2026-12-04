@@ -1,0 +1,22 @@
+TEMA 07 · INTERCAMBIO DE GASES Y SISTEMAS CIRCULATORIOS
+
+Abre index.html en tu navegador. No requiere instalación ni JavaScript.
+El botón dorado abre directamente el juego en una nueva pestaña de Kahoot!.
+
+JUEGO
+https://kahoot.it/solo?quizId=8b5a3a5d-2fb3-41c0-b212-6d4374a29922
+
+DISEÑO
+Mantiene el diseño aprobado de Tema 05: tipografía azul marino sin subrayado,
+paleta azul/dorado, ilustración sobre fondo oscuro y botón dorado con relieve.
+La ilustración SVG original es un esquema conceptual de intercambio y
+transporte de O₂ y CO₂; no representa la anatomía de una especie concreta.
+
+ARCHIVOS
+index.html — Contenido, ilustración y enlace al juego.
+styles.css — Estilos adaptables a escritorio y teléfono.
+mockup-desktop.jpg — Vista previa del diseño.
+
+Para cambiar el juego, edita href en el enlace class="primary-button".
+Necesita Internet para Kahoot! y las fuentes de Google; incluye fuentes locales
+de respaldo. No se modificó ni publicó el sitio existente ni la página Tema 05.
