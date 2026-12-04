@@ -1,0 +1,24 @@
+MOCKUP LOCAL · KAHOOT! / FISIOLOGÍA ANIMAL
+
+Abre index.html en tu navegador. No requiere instalación ni JavaScript.
+La página conserva el diseño del curso y presenta la ilustración y las
+instrucciones como contenido de la página, sin reproductor incrustado.
+
+El botón dorado Comenzar repaso abre directamente el juego en Kahoot!
+en una nueva pestaña, dejando esta página disponible para regresar.
+
+JUEGO
+https://kahoot.it/solo/?quizId=0f2d6ad9-7cde-4ab4-9fd0-01499952966d
+
+ARCHIVOS
+index.html — Contenido y enlace directo al juego.
+styles.css — Diseño adaptable a escritorio y teléfono.
+mockup-desktop.jpg — Vista previa del diseño.
+
+CAMBIAR EL JUEGO
+Edita el enlace href del botón con class="primary-button" en index.html.
+Actualiza el título del tema según corresponda.
+
+Necesita Internet para jugar en Kahoot! y cargar las fuentes de Google.
+Sin las fuentes externas, se usan Georgia y Arial como respaldo.
+No se modificó ni publicó el sitio existente.
