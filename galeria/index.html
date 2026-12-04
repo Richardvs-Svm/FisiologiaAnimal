@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Galería de carteles estudiantiles del Coloquio de Fisiología Animal Comparada, Facultad de Ciencias, UNAM.">
+  <meta name="color-scheme" content="light dark">
+  <title>Galería de carteles | Fisiología Animal</title>
+  <link rel="stylesheet" href="assets/gallery.css">
+  <script src="posters.js" defer></script>
+  <script src="assets/gallery.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#galeria">Saltar a los carteles</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://animalphysiology.poikilomorph.com/">
+        <span class="brand-mark" aria-hidden="true">φ</span>
+        <span><span class="brand-title">Fisiología Animal</span><span class="brand-subtitle">Facultad de Ciencias · UNAM</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="https://animalphysiology.poikilomorph.com/#temas">Todas las actividades</a>
+        <a href="./" aria-current="page">Galería</a>
+        <a href="https://poikilomorph.com/">poikilomorph.com</a>
+      </nav>
+    </div>
+  </header>
+  <section class="gallery-banner" aria-labelledby="page-title">
+    <div class="banner-inner">
+      <div><h1 id="page-title">Galería de carteles</h1><p class="gallery-subtitle">Coloquio de Fisiología Animal Comparada</p></div>
+      <p class="poster-count" id="poster-count" aria-live="polite"></p>
+    </div>
+  </section>
+  <main id="galeria" class="gallery-main">
+    <div id="poster-gallery" class="poster-gallery" aria-label="Carteles estudiantiles"></div>
+    <p id="empty-gallery" class="empty-gallery" hidden>Aún no hay carteles en esta galería.</p>
+    <noscript><p>Activa JavaScript para ver la galería y ampliar los carteles.</p></noscript>
+    <footer class="gallery-footer"><span id="example-notice" hidden>Imágenes de ejemplo</span><span>Selecciona un cartel para ampliarlo</span></footer>
+  </main>
+  <dialog id="poster-viewer" class="poster-viewer" aria-labelledby="poster-title" aria-describedby="poster-metadata">
+    <header class="viewer-header">
+      <div class="viewer-heading"><h2 id="poster-title"></h2><p id="poster-metadata"></p></div>
+      <button id="close-viewer" class="close-button" type="button" autofocus aria-label="Cerrar cartel">Cerrar <span aria-hidden="true">×</span></button>
+    </header>
+    <div id="image-viewport" class="image-viewport">
+      <div id="image-stage" class="image-stage"><img id="viewer-image" alt=""></div>
+      <p id="image-error" class="image-error" role="alert" hidden>No se pudo cargar la imagen. Comprueba el archivo del cartel.</p>
+    </div>
+    <footer class="viewer-footer"><div class="zoom-controls" role="group" aria-label="Zoom del cartel"><button id="zoom-out" class="viewer-button" type="button" aria-label="Alejar" disabled>−</button><output id="zoom-level" aria-label="Nivel de zoom respecto al ajuste inicial" aria-live="polite">100 %</output><button id="zoom-in" class="viewer-button" type="button" aria-label="Acercar" disabled>+</button><button id="reset-zoom" class="viewer-button" type="button" disabled>Ajustar</button></div><a id="original-image" target="_blank" rel="noopener">Abrir imagen original</a><span class="keyboard-hint">Esc para cerrar</span></footer>
+  </dialog>
+</body>
+</html>

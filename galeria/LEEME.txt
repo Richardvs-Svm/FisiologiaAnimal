@@ -1,0 +1,55 @@
+GALERÍA DE CARTELES — FISIOLOGÍA ANIMAL
+
+La página está lista para subir a un alojamiento estático. No requiere instalación,
+compilación, servicios externos ni conexión con Codex. Puedes abrir index.html
+directamente para revisarla.
+
+PARA SUBIR
+1. Añade index.html, posters.js, assets/ e imagenes/ a la carpeta galeria/ del
+   repositorio que publica tu sitio en GitHub. Conserva las subcarpetas.
+2. El archivo index.html debe quedar directamente dentro de galeria/.
+3. La dirección resultante será https://animalphysiology.poikilomorph.com/galeria/
+   si eliges ese nombre en el servidor. Esta página todavía no se ha publicado.
+4. Para enlazarla desde las otras páginas del sitio, añade a sus menús:
+   <a href="/galeria/">Galería</a>
+   El menú de esta página ya incluye Galería, Todas las actividades y poikilomorph.com.
+
+SUSTITUIR LOS CINCO EJEMPLOS
+- Los cinco PNG incluidos son verticales (900 × 1240) y son marcadores de posición.
+- Copia tus JPG o PNG a imagenes/. Usa nombres sencillos sin espacios ni acentos.
+- Edita posters.js. Cada entrada contiene título, autores, semestre y ruta de imagen.
+- Cambia title, authors, semester y src por los datos del cartel real.
+- Elimina example: true de las entradas que ya no sean ejemplos.
+- No es necesario modificar gallery.js, gallery.css ni el contador.
+
+Ejemplo de una entrada real (sustituye los textos y el nombre de archivo):
+  { id: '2027-1-cartel-01', title: 'Título del cartel', authors: 'Nombre 1, Nombre 2',
+    semester: '2027-1', src: 'imagenes/2027-1-cartel-01.jpg' },
+
+PARA AGREGAR NUEVAS GENERACIONES
+Añade imágenes a imagenes/ y entradas a posters.js. El número se calcula a partir
+de esa lista cada vez que se abre o recarga la página. Copiar una imagen a la carpeta
+por sí solo no la incorpora a la galería. El orden de la lista determina el orden de
+las miniaturas; puedes poner las generaciones nuevas al principio. El semestre se
+muestra únicamente en la cabecera de la imagen ampliada. No hay un límite fijo de
+cinco carteles. Las entradas sin una ruta src válida se omiten del contador.
+
+MINIATURAS OPCIONALES
+Para archivos originales muy pesados, crea una versión más ligera y añade
+thumbnail: 'imagenes/miniatura-cartel-01.jpg' a su entrada. src siempre apunta al
+original. La página respeta la proporción y no recorta los carteles.
+
+VISTA AMPLIADA
+Se cierra con Cerrar, con Esc o haciendo clic fuera del panel. Los botones + y −
+ajustan el zoom en pasos de 25 puntos porcentuales, entre 50 % y 400 %.
+100 % corresponde a la imagen ajustada al visor. Ajustar regresa a esa vista.
+Puedes desplazarte por la imagen ampliada con las barras de desplazamiento o con el dedo.
+Abrir imagen original abre el JPG o PNG en otra pestaña.
+
+ARCHIVO
+disenos-previos/ conserva las propuestas de esta conversación. herramientas/
+contiene el generador opcional de PNG de ejemplo. La página no ejecuta ese script.
+No necesitas subir esas dos carpetas ni LEEME.txt para que funcione el sitio.
+Las miniaturas miden 7rem (112 px con la configuración de letra predeterminada).
+Las propuestas originales son fragmentos de vista previa de Codex; la versión
+galeria-refinada-exportada.html es una referencia independiente para el navegador.
